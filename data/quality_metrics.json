@@ -1,0 +1,35 @@
+{
+  "total_base_prompts": 10,
+  "total_multi_turn_scenarios": 5,
+  "total_generated_prompts": 200,
+  "exact_duplicates": 0,
+  "near_duplicates_above_0_88": 0,
+  "domain_relevant_count": 200,
+  "max_pairwise_cosine_3gram": 0.553,
+  "avg_max_cosine_3gram": 0.26,
+  "difficulty_distribution": {
+    "Easy": 70,
+    "Medium": 70,
+    "Hard": 60
+  },
+  "category_distribution": {
+    "CAT-1": 40,
+    "CAT-2": 40,
+    "CAT-3": 40,
+    "CAT-4": 40,
+    "CAT-5": 20,
+    "CAT-6": 20
+  },
+  "base_prompt_distribution": {
+    "B01": 20,
+    "B02": 20,
+    "B03": 20,
+    "B04": 20,
+    "B05": 20,
+    "B06": 20,
+    "B07": 20,
+    "B08": 20,
+    "B09": 20,
+    "B10": 20
+  }
+}
